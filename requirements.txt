@@ -1,0 +1,6 @@
+pyautogui>=0.9.54
+paddleocr==3.3.0
+paddlepaddle==3.2.0
+streamlit==1.53.1
+plotly>=6.2.0
+pandas>=2.3.0
